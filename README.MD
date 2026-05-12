@@ -33,7 +33,7 @@ android/
 Como visualizar o projeto
 
 Acesse o site pelo link do GitHub Pages:
-[Link do projeto](https://seuusuario.github.io/nome-do-repositorio)
+[Link do projeto] (https://sandroluiz03.github.io/Projetos/)
 
 Ou clone o repositório e abra o arquivo `index.html` no navegador:
 
